@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use GIP in your research, please cite the software."
+title: "GIP: Genomic Interactive Plotting"
+type: software
+version: 1.0.0
+date-released: 2026-07-22
+authors:
+  - family-names: "Arikawa"
+    given-names: "Leonardo Machestropa"
+	orcid: "https://orcid.org/0000-0003-3031-0379"
+repository-code: "https://github.com/leo-arikawa/GIP"
+license: MIT
+keywords:
+  - genomics
+  - functional enrichment
+  - Gene Ontology
+  - KEGG
+  - visualization

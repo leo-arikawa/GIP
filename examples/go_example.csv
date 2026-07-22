@@ -1,0 +1,4 @@
+ID;Description;geneID;GeneRatio;pvalue
+GO:0007399;nervous system development;GENE1/GENE2/GENE3;3/100;0.001
+GO:0006810;transport;GENE2/GENE4;2/100;0.008
+GO:0006412;translation;GENE5;1/100;0.025
