@@ -91,7 +91,7 @@ Plots are saved only when the user selects **Save as**. Depending on the analysi
 
 ## Citation
 
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Replace the marked author fields before publishing the repository.
+Citation metadata is provided in [`CITATION.cff`](CITATION.cff). 
 
 ## License
 
